@@ -1,0 +1,17 @@
+{
+  "seed": 20261231,
+  "grade": {
+    "n": 14641,
+    "contra_H2": 0,
+    "Dneg": 0,
+    "falhas_H1": 2485
+  },
+  "busca": {
+    "n": 20000,
+    "contra_H2": 0,
+    "Dneg": 0,
+    "falhas_H1": 2671
+  },
+  "comutativa": true,
+  "associativa": true
+}

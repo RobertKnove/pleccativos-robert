@@ -1,0 +1,145 @@
+{
+ "Phi_composto": {
+  "casos": 20000,
+  "falhas": 0,
+  "defeito_zero": 754
+ },
+ "Phi3_zero": {
+  "zero": 416,
+  "total": 5000,
+  "exemplos": "[[(Fraction(0, 1), Fraction(-3, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(2, 1), Fraction(0, 1))], [(Fraction(1, 1), Fraction(0, 1)), (Fraction(3, 1), Fraction(-1, 1)), (Fraction(-2, 1), Fraction(2, 1))], [(Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1)), (Fraction(-1, 1), Fraction(1, 1))]]"
+ },
+ "fibra_varredura": {
+  "familias": 300,
+  "alpha_zero": 36,
+  "ordens": {
+   "2": 35,
+   "1": 264,
+   "3": 1
+  }
+ },
+ "somas_fit": {
+  "alt_harm": {
+   "pontos_tensao": [
+    [
+     50,
+     6.407184427206179
+    ],
+    [
+     100,
+     7.436980186804333
+    ],
+    [
+     200,
+     8.471719706941254
+    ],
+    [
+     500,
+     9.843161054706814
+    ],
+    [
+     1000,
+     10.881882575545607
+    ],
+    [
+     2000,
+     11.921103533885455
+    ],
+    [
+     5000,
+     13.295239684196684
+    ]
+   ],
+   "ajuste_log_slope": 1.4962,
+   "intercept": 0.5481
+  },
+  "alt_alt": {
+   "pontos_tensao": [
+    [
+     50,
+     2.5912262494526717
+    ],
+    [
+     100,
+     2.9377748484749078
+    ],
+    [
+     200,
+     3.2843421893016345
+    ],
+    [
+     500,
+     3.742485805274235
+    ],
+    [
+     1000,
+     4.089059145555082
+    ],
+    [
+     2000,
+     4.43563267333511
+    ],
+    [
+     5000,
+     4.893778021772191
+    ]
+   ],
+   "ajuste_log_slope": 0.5,
+   "intercept": 0.6352
+  },
+  "harm_zero": {
+   "pontos_tensao": [
+    [
+     50,
+     0.0
+    ],
+    [
+     100,
+     0.0
+    ],
+    [
+     200,
+     0.0
+    ],
+    [
+     500,
+     0.0
+    ],
+    [
+     1000,
+     0.0
+    ],
+    [
+     2000,
+     0.0
+    ],
+    [
+     5000,
+     0.0
+    ]
+   ],
+   "ajuste_log_slope": 0.0,
+   "intercept": 0.0
+  }
+ },
+ "classif_diag": {
+  "uniforme": {
+   "plec%": 62.8,
+   "F1so%": 22.98,
+   "F2so%": 24.5,
+   "ambos%": 15.32
+  },
+  "gaussiano015": {
+   "plec%": 47.83,
+   "F1so%": 7.49,
+   "F2so%": 34.8,
+   "ambos%": 5.54
+  },
+  "mudanca_regime015": {
+   "plec%": 56.94,
+   "F1so%": 18.8,
+   "F2so%": 26.45,
+   "ambos%": 11.69
+  }
+ }
+}
